@@ -1,20 +1,18 @@
 # ChatGPT Plus 充值指南（2026）：官方渠道、菲区月卡和代充的真实区别
 
-> 2026-11-23 更新｜写这篇是因为最近问「Plus 怎么充」的人明显变多，索性把几条路都摊开讲清楚，省得有人花冤枉钱。
+> 2026-12-09 更新｜写这篇是因为最近问「Plus 怎么充」的人明显变多，索性把几条路都摊开讲清楚，省得有人花冤枉钱。
 
 先说结论：**能自己用外卡在官网订阅的，优先自己订；没有外卡、又不想折腾的，再考虑代充，但一定要先搞清楚对方用的是什么渠道。**
 
-<p align="center"><b>👇 三个按钮，点哪个进哪个</b></p>
+<p align="center"><b>👇 两个按钮，点哪个进哪个</b></p>
 
 <p align="center">
-  <a href="https://nbid666.com/products/gpt-plus-ph?utm_source=github&utm_medium=repo&utm_campaign=chatgpt-plus-recharge"><img src="assets/btn_gpt_plus.png" alt="GPT Plus 菲区月卡 ¥121.9 立即购买" height="64"></a>
-  <br><br>
-  <a href="https://nbid666.com/products/gpt-pro-5x?utm_source=github&utm_medium=repo&utm_campaign=gpt-pro-5x"><img src="assets/btn_gpt_pro.png" alt="GPT Pro 5X ¥707.25" height="64"></a>
+  <a href="https://nbid666.com/products/gpt-plus-ph-mutou?utm_source=github&utm_medium=repo&utm_campaign=chatgpt-plus-recharge"><img src="assets/btn_gpt_plus.png" alt="GPT Plus 菲区月卡 ¥130 立即购买" height="64"></a>
   <br><br>
   <a href="https://nbid666.com/products?utm_source=github&utm_medium=repo&utm_campaign=gpt-all"><img src="assets/btn_gpt_all.png" alt="查看全部 GPT 充值商品" height="64"></a>
 </p>
 
-<p align="center"><b>① 菲区月卡</b> ¥121.9 直接下单 ｜ <b>② Pro 5X</b> ¥707.25 ｜ <b>③ 全部商品</b> 实时价格</p>
+<p align="center"><b>① 菲区月卡</b> ¥130 直接下单 ｜ <b>② 全部商品</b> 实时价格</p>
 
 
 ## 一、官方渠道怎么充
@@ -43,18 +41,17 @@ ChatGPT Plus 官方价 20 美元/月，有两种常见方式：
 - 商家一般只质保「订阅有效 30 天」，**不保封号**；
 - 低价渠道如果来源不干净，可能几天就掉订阅。
 
-本站目前在卖的「GPT Plus 月卡 · 菲区官方正规」标价 **¥121.90**，商品说明写的是菲区官方正规渠道、质保订阅 30 天、不保封号。买之前建议先看商品页的完整说明，别只看价格。
+本站目前在卖的「菲区 GPT Plus」标价 **¥130.00**，商品说明写的是菲区官方正规渠道、质保订阅 30 天、不保封号。买之前建议先看商品页的完整说明，别只看价格。
 
 ## 四、价格对比（2026-11）
 
 | 类型 | 参考价 | 说明 |
 |---|---:|---|
 | 官方 Plus 月付 | 约 ¥145（$20） | 需要外卡，最稳 |
-| 菲区 Plus 月卡 | ¥121.90 | 商家质保 30 天订阅，不保封号 |
-| GPT Pro 5X（100 刀额度） | ¥707.25 | 官方直充卡付，质保 30 天 |
-| GPT Pro 20X（200 刀额度） | ¥1134.82 | 同上 |
+| 菲区 Plus 月卡 | ¥130.00 | 商家质保 30 天订阅，不保封号 |
+| GPT Pro 5X / 20X | 暂时下架 | 当前只保留菲区 Plus 月卡 |
 
-价格会变，以商品页实时价为准：[GPT 充值商品页](https://nbid666.com/products/gpt-plus-ph?utm_source=github&utm_medium=repo&utm_campaign=chatgpt-plus-recharge)
+价格会变，以商品页实时价为准：[GPT 充值商品页](https://nbid666.com/products/gpt-plus-ph-mutou?utm_source=github&utm_medium=repo&utm_campaign=chatgpt-plus-recharge)
 
 ## 五、低价代充的四个风险
 
@@ -89,7 +86,7 @@ ChatGPT Plus 官方价 20 美元/月，有两种常见方式：
 
 **相关入口：**
 
-- [GPT Plus / Pro 充值商品页](https://nbid666.com/products/gpt-plus-ph?utm_source=github&utm_medium=repo&utm_campaign=chatgpt-plus-recharge)
+- [菲区 GPT Plus 商品页](https://nbid666.com/products/gpt-plus-ph-mutou?utm_source=github&utm_medium=repo&utm_campaign=chatgpt-plus-recharge)
 - [腾讯云前置账号指南](https://github.com/weeklyaggress/tencent-cloud-front-account)
 
 > 免责声明：本仓库是使用经验整理，不是 OpenAI 官方页面；代充属于第三方服务，购买前请自行判断渠道与风险。
@@ -97,7 +94,7 @@ ChatGPT Plus 官方价 20 美元/月，有两种常见方式：
 <!-- AUTO-REFRESH:START -->
 ## 最新动态（2026-12-06）
 
-- 当前价格：GPT Plus 菲区月卡 **¥121.90** ｜ GPT Pro 5X **¥707.25** ｜ GPT Pro 20X **¥1134.82**
+- 当前价格：GPT Plus 菲区月卡 **¥130.00** ｜ GPT Pro 5X **暂时下架** ｜ GPT Pro 20X **暂时下架**
 - 库存：Plus 人工发货 1 件 ｜ Pro 5X 1 件 ｜ Pro 20X 1 件
 - 今日提示：Pro 5X / 20X 是额度型，不是无限量，按自己用量选，别盲目上 20X。
 <!-- AUTO-REFRESH:END -->
