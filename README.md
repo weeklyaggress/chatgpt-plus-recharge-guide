@@ -7,9 +7,9 @@
 <p align="center"><b>👇 两个按钮，点哪个进哪个</b></p>
 
 <p align="center">
-  <a href="https://gg.tangping.icu/products/gpt-plus-ph-mutou?utm_source=github&utm_medium=repo&utm_campaign=chatgpt-plus-recharge"><img src="assets/btn_gpt_plus.png" alt="GPT Plus 菲区月卡 ¥130 立即购买" height="64"></a>
+  <a href="https://nbid666.com/products/gpt-plus-ph-mutou?utm_source=github&utm_medium=repo&utm_campaign=chatgpt-plus-recharge"><img src="assets/btn_gpt_plus.png" alt="GPT Plus 菲区月卡 ¥130 立即购买" height="64"></a>
   <br><br>
-  <a href="https://gg.tangping.icu/products?utm_source=github&utm_medium=repo&utm_campaign=gpt-all"><img src="assets/btn_gpt_all.png" alt="查看全部 GPT 充值商品" height="64"></a>
+  <a href="https://nbid666.com/products?utm_source=github&utm_medium=repo&utm_campaign=gpt-all"><img src="assets/btn_gpt_all.png" alt="查看全部 GPT 充值商品" height="64"></a>
 </p>
 
 <p align="center"><b>① 菲区月卡</b> ¥130 直接下单 ｜ <b>② 全部商品</b> 实时价格</p>
@@ -51,7 +51,7 @@ ChatGPT Plus 官方价 20 美元/月，有两种常见方式：
 | 菲区 Plus 月卡 | ¥130.00 | 商家质保 30 天订阅，不保封号 |
 | GPT Pro 5X / 20X | 暂时下架 | 当前只保留菲区 Plus 月卡 |
 
-价格会变，以商品页实时价为准：[GPT 充值商品页](https://gg.tangping.icu/products/gpt-plus-ph-mutou?utm_source=github&utm_medium=repo&utm_campaign=chatgpt-plus-recharge)
+价格会变，以商品页实时价为准：[GPT 充值商品页](https://nbid666.com/products/gpt-plus-ph-mutou?utm_source=github&utm_medium=repo&utm_campaign=chatgpt-plus-recharge)
 
 ## 五、低价代充的四个风险
 
@@ -86,7 +86,7 @@ ChatGPT Plus 官方价 20 美元/月，有两种常见方式：
 
 **相关入口：**
 
-- [菲区 GPT Plus 商品页](https://gg.tangping.icu/products/gpt-plus-ph-mutou?utm_source=github&utm_medium=repo&utm_campaign=chatgpt-plus-recharge)
+- [菲区 GPT Plus 商品页](https://nbid666.com/products/gpt-plus-ph-mutou?utm_source=github&utm_medium=repo&utm_campaign=chatgpt-plus-recharge)
 - [腾讯云前置账号指南](https://github.com/weeklyaggress/tencent-cloud-front-account)
 
 > 免责声明：本仓库是使用经验整理，不是 OpenAI 官方页面；代充属于第三方服务，购买前请自行判断渠道与风险。
